@@ -67,6 +67,50 @@ const trainers = [
   },
 ];
 
+const memberships = [
+  {
+    id: 1,
+    name: "BASIC",
+    price: "1,500",
+    duration: "per month",
+    description: "A simple start to your fitness journey.",
+    features: [
+      "Gym equipment access",
+      "Basic workout guidance",
+      "Locker room access",
+    ],
+    popular: false,
+  },
+  {
+    id: 2,
+    name: "STANDARD",
+    price: "2,500",
+    duration: "per month",
+    description: "Everything you need for consistent progress.",
+    features: [
+      "All Basic benefits",
+      "Cardio and strength training",
+      "Group fitness sessions",
+      "Progress tracking",
+    ],
+    popular: true,
+  },
+  {
+    id: 3,
+    name: "PREMIUM",
+    price: "4,000",
+    duration: "per month",
+    description: "A more personalized fitness experience.",
+    features: [
+      "All Standard benefits",
+      "Personal training sessions",
+      "Priority workout guidance",
+      "Personal fitness plan",
+    ],
+    popular: false,
+  },
+];
+
 function App() {
   return (
     <div className="website">
@@ -212,6 +256,59 @@ function App() {
                   <h3>{trainer.name}</h3>
                   <p>{trainer.specialty}</p>
                 </div>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section className="membership" id="membership">
+          <div className="membership-heading">
+            <p className="eyebrow">INVEST IN YOURSELF</p>
+            <h2>
+              CHOOSE YOUR <span>MEMBERSHIP</span>
+            </h2>
+            <p>
+              Find the right plan for your goals and start building
+              a stronger version of yourself.
+            </p>
+          </div>
+
+          <div className="membership-grid">
+            {memberships.map((plan) => (
+              <article
+                className={`membership-card ${plan.popular ? "popular" : ""
+                  }`}
+                key={plan.id}
+              >
+                {plan.popular && (
+                  <span className="popular-label">MOST POPULAR</span>
+                )}
+
+                <h3>{plan.name}</h3>
+                <p className="membership-description">
+                  {plan.description}
+                </p>
+
+                <div className="membership-price">
+                  <span className="currency">ETB</span>
+                  <strong>{plan.price}</strong>
+                </div>
+
+                <p className="membership-duration">{plan.duration}</p>
+
+                <div className="membership-divider"></div>
+
+                <ul>
+                  {plan.features.map((feature, index) => (
+                    <li key={index}>
+                      <span>✓</span> {feature}
+                    </li>
+                  ))}
+                </ul>
+
+                <a href="#contact" className="membership-button">
+                  CHOOSE PLAN
+                </a>
               </article>
             ))}
           </div>

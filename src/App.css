@@ -381,6 +381,171 @@ a {
   font-size: 12px;
 }
 
+/* ==============================
+   MEMBERSHIP SECTION
+============================== */
+
+.membership {
+  padding: 100px 10%;
+  background: #080808;
+}
+
+.membership-heading {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 55px;
+}
+
+.membership-heading h2 {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: clamp(38px, 5vw, 60px);
+  font-weight: 900;
+}
+
+.membership-heading h2 span {
+  color: #ed242b;
+}
+
+.membership-heading>p:last-child {
+  color: #aaaaaa;
+  font-size: 13px;
+  line-height: 1.8;
+  margin-top: 15px;
+}
+
+.membership-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  align-items: stretch;
+}
+
+.membership-card {
+  position: relative;
+  padding: 35px 27px;
+  background: #141414;
+  border: 1px solid #292929;
+  transition: transform 0.3s, border-color 0.3s;
+}
+
+.membership-card:hover {
+  transform: translateY(-8px);
+  border-color: #ed242b;
+}
+
+.membership-card.popular {
+  border: 2px solid #ed242b;
+}
+
+.popular-label {
+  display: inline-block;
+  background: #ed242b;
+  padding: 8px 12px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+.membership-card h3 {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.membership-description {
+  color: #aaaaaa;
+  font-size: 12px;
+  line-height: 1.7;
+  margin-top: 10px;
+  min-height: 42px;
+}
+
+.membership-price {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-top: 25px;
+}
+
+.currency {
+  color: #ed242b;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.membership-price strong {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 48px;
+}
+
+.membership-duration {
+  color: #999999;
+  font-size: 11px;
+}
+
+.membership-divider {
+  height: 1px;
+  background: #333333;
+  margin: 25px 0;
+}
+
+.membership-card ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+  min-height: 140px;
+}
+
+.membership-card li {
+  color: #cccccc;
+  font-size: 12px;
+}
+
+.membership-card li span {
+  color: #ed242b;
+  font-weight: 800;
+  margin-right: 8px;
+}
+
+.membership-button {
+  display: block;
+  margin-top: 30px;
+  padding: 15px;
+  text-align: center;
+  background: #292929;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  transition: background 0.3s;
+}
+
+.popular .membership-button,
+.membership-button:hover {
+  background: #ed242b;
+}
+
+@media (max-width: 950px) {
+  .membership {
+    padding: 85px 6%;
+  }
+
+  .membership-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .membership {
+    padding: 70px 7%;
+  }
+
+  .membership-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (max-width: 900px) {
   .trainers {
     padding: 85px 6%;
