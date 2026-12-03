@@ -8,7 +8,9 @@ The website presents Muscle Fitness Gym, located in Megenagna, Addis Ababa, thro
 
 [View Live Website](https://future-fs-03-rouge-ten.vercel.app/)
 
-> Replace `YOUR_VERCEL_DEPLOYMENT_URL` with your Vercel deployment URL after deployment.
+## 📸 Website Preview
+
+![Muscle Fitness Gym Website Preview](screenshots/gym-website.png)
 
 ## 📌 Project Overview
 
