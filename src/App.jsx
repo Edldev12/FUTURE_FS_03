@@ -1,6 +1,45 @@
 
 import "./App.css";
 
+const programs = [
+  {
+    id: 1,
+    number: "01",
+    title: "Strength Training",
+    description:
+      "Build muscle, develop strength, and improve your overall physical performance.",
+    image:
+      "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=800",
+  },
+  {
+    id: 2,
+    number: "02",
+    title: "Personal Training",
+    description:
+      "Get focused workout guidance and a training approach built around your goals.",
+    image:
+      "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800",
+  },
+  {
+    id: 3,
+    number: "03",
+    title: "Cardio Training",
+    description:
+      "Improve your endurance, stay active, and challenge yourself with cardio workouts.",
+    image:
+      "https://images.unsplash.com/photo-1538805060514-97d9cc17730c?w=800",
+  },
+  {
+    id: 4,
+    number: "04",
+    title: "Group Fitness",
+    description:
+      "Stay motivated and enjoy exercising with others in an energetic environment.",
+    image:
+      "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800",
+  },
+];
+
 function App() {
   return (
     <div className="website">
@@ -58,15 +97,58 @@ function App() {
 
         <section className="intro" id="about">
           <p className="eyebrow">WELCOME TO MUSCLE FITNESS</p>
+
           <h2>
             YOUR JOURNEY.
             <span> YOUR STRENGTH.</span>
           </h2>
+
           <p>
             A fitness space designed to help you work toward your
             personal goals. Start your journey and make every
             workout count.
           </p>
+        </section>
+
+        <section className="programs" id="programs">
+          <div className="programs-heading">
+            <div>
+              <p className="eyebrow">TRAIN WITH PURPOSE</p>
+              <h2>
+                OUR FITNESS <span>PROGRAMS</span>
+              </h2>
+            </div>
+
+            <p className="programs-subtitle">
+              Find your focus. Choose your challenge. Make every
+              workout count.
+            </p>
+          </div>
+
+          <div className="programs-grid">
+            {programs.map((program) => (
+              <article className="program-card" key={program.id}>
+                <div className="program-image">
+                  <img
+                    src={program.image}
+                    alt={program.title}
+                    loading="lazy"
+                  />
+                  <span className="program-number">
+                    {program.number}
+                  </span>
+                </div>
+
+                <div className="program-info">
+                  <h3>{program.title}</h3>
+                  <p>{program.description}</p>
+                  <a href="#contact" className="program-link">
+                    LEARN MORE <span>→</span>
+                  </a>
+                </div>
+              </article>
+            ))}
+          </div>
         </section>
       </main>
     </div>
