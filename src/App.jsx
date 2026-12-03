@@ -1,6 +1,6 @@
 
 import "./App.css";
-
+import { useState } from "react";
 const programs = [
   {
     id: 1,
@@ -112,6 +112,13 @@ const memberships = [
 ];
 
 function App() {
+  const [formSubmitted, setFormSubmitted] = useState(false);
+
+  function handleSubmit(event) {
+    event.preventDefault();
+    setFormSubmitted(true);
+    event.target.reset();
+  }
   return (
     <div className="website">
       <nav className="navbar">
@@ -313,7 +320,84 @@ function App() {
             ))}
           </div>
         </section>
+        <section className="contact" id="contact">
+          <div className="contact-heading">
+            <p className="eyebrow">GET IN TOUCH</p>
+            <h2>
+              START YOUR <span>FITNESS JOURNEY</span>
+            </h2>
+            <p>
+              Have questions about our programs or membership plans?
+              Send us a message.
+            </p>
+          </div>
 
+          <div className="contact-container">
+            <div className="contact-info">
+              <h3>LET'S CONNECT</h3>
+              <p>
+                We're ready to help you take the next step toward
+                your fitness goals.
+              </p>
+
+              <div className="contact-detail">
+                <span>LOCATION</span>
+                <p>Megenagna, Addis Ababa, Ethiopia</p>
+              </div>
+
+              <div className="contact-detail">
+                <span>GYM</span>
+                <p>Muscle Fitness Gym</p>
+              </div>
+
+              <div className="contact-detail">
+                <span>VISIT US</span>
+                <p>Come and explore your fitness journey with us.</p>
+              </div>
+            </div>
+
+            <form className="contact-form" onSubmit={handleSubmit}>
+              <h3>SEND US A MESSAGE</h3>
+
+              <label htmlFor="contact-name">Your Name</label>
+              <input
+                type="text"
+                id="contact-name"
+                name="name"
+                placeholder="Enter your name"
+                required
+              />
+
+              <label htmlFor="contact-email">Your Email</label>
+              <input
+                type="email"
+                id="contact-email"
+                name="email"
+                placeholder="Enter your email"
+                required
+              />
+
+              <label htmlFor="contact-message">Your Message</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="5"
+                placeholder="Write your message..."
+                required
+              ></textarea>
+
+              <button type="submit" className="contact-submit">
+                SEND MESSAGE
+              </button>
+
+              {formSubmitted && (
+                <p className="form-success">
+                  Thank you! Your demo message has been submitted.
+                </p>
+              )}
+            </form>
+          </div>
+        </section>
 
       </main>
     </div>
