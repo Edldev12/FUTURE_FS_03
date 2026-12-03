@@ -400,6 +400,50 @@ function App() {
         </section>
 
       </main>
+      <footer className="footer">
+        <div className="footer-container">
+          <div className="footer-brand">
+            <a href="#home" className="logo">
+              MUSCLE<span>FITNESS</span>
+            </a>
+
+            <p>
+              Build your strength, improve your fitness, and become
+              the strongest version of yourself.
+            </p>
+
+            <span className="footer-location">
+              MEGENAGNA · ADDIS ABABA, ETHIOPIA
+            </span>
+          </div>
+
+          <div className="footer-links">
+            <h3>QUICK LINKS</h3>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#programs">Programs</a>
+            <a href="#trainers">Trainers</a>
+            <a href="#membership">Membership</a>
+            <a href="#contact">Contact</a>
+          </div>
+
+          <div className="footer-contact">
+            <h3>GET IN TOUCH</h3>
+            <p>Megenagna, Addis Ababa</p>
+            <a href="#contact">Send us a message</a>
+            <a href="#membership">Explore Membership</a>
+          </div>
+        </div>
+
+        <div className="footer-bottom">
+          <p>
+            © {new Date().getFullYear()} Muscle Fitness Gym. All rights
+            reserved.
+          </p>
+
+          <a href="#home">BACK TO TOP ↑</a>
+        </div>
+      </footer>
     </div>
   );
 }
