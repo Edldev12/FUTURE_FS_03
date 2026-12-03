@@ -284,6 +284,133 @@ a {
   font-size: 17px;
 }
 
+/* ==============================
+   TRAINERS SECTION
+============================== */
+
+.trainers {
+  padding: 100px 10%;
+  background: #101010;
+}
+
+.trainers-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 30px;
+  margin-bottom: 50px;
+}
+
+.trainers-heading h2 {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: clamp(38px, 5vw, 60px);
+  font-weight: 900;
+}
+
+.trainers-heading h2 span {
+  color: #ed242b;
+}
+
+.trainers-subtitle {
+  max-width: 310px;
+  color: #aaaaaa;
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 8px;
+}
+
+.trainers-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.trainer-card {
+  background: #080808;
+  border: 1px solid #242424;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.trainer-card:hover {
+  transform: translateY(-8px);
+  border-color: #ed242b;
+}
+
+.trainer-image {
+  position: relative;
+  height: 350px;
+  overflow: hidden;
+}
+
+.trainer-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.trainer-card:hover .trainer-image img {
+  transform: scale(1.07);
+}
+
+.trainer-number {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: #ed242b;
+  padding: 9px 13px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.trainer-info {
+  padding: 25px 20px;
+  border-top: 2px solid #ed242b;
+}
+
+.trainer-info h3 {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 25px;
+  font-weight: 800;
+  margin-bottom: 9px;
+}
+
+.trainer-info p {
+  color: #aaaaaa;
+  font-size: 12px;
+}
+
+@media (max-width: 900px) {
+  .trainers {
+    padding: 85px 6%;
+  }
+
+  .trainers-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .trainers {
+    padding: 70px 7%;
+  }
+
+  .trainers-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .trainers-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .trainer-image {
+    height: 380px;
+  }
+}
+
 @media (max-width: 1100px) {
   .programs {
     padding: 85px 6%;

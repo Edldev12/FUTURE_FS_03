@@ -40,6 +40,33 @@ const programs = [
   },
 ];
 
+const trainers = [
+  {
+    id: 1,
+    number: "01",
+    name: "STRENGTH COACH",
+    specialty: "Strength & Muscle Building",
+    image:
+      "https://images.unsplash.com/photo-1567013127542-490d757e51fc?w=800",
+  },
+  {
+    id: 2,
+    number: "02",
+    name: "PERSONAL COACH",
+    specialty: "Personal Fitness Training",
+    image:
+      "https://images.unsplash.com/photo-1549476464-37392f717541?w=800",
+  },
+  {
+    id: 3,
+    number: "03",
+    name: "FITNESS COACH",
+    specialty: "Cardio & Conditioning",
+    image:
+      "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=800",
+  },
+];
+
 function App() {
   return (
     <div className="website">
@@ -54,6 +81,7 @@ function App() {
           <a href="#programs">Programs</a>
           <a href="#membership">Membership</a>
           <a href="#contact">Contact</a>
+          <a href="#trainers">Trainers</a>
         </div>
 
         <a href="#membership" className="nav-button">
@@ -150,6 +178,46 @@ function App() {
             ))}
           </div>
         </section>
+        <section className="trainers" id="trainers">
+          <div className="trainers-heading">
+            <div>
+              <p className="eyebrow">MEET THE TEAM</p>
+              <h2>
+                TRAIN WITH <span>EXCELLENCE</span>
+              </h2>
+            </div>
+
+            <p className="trainers-subtitle">
+              Find motivation, build confidence, and work toward
+              your fitness goals with the right guidance.
+            </p>
+          </div>
+
+          <div className="trainers-grid">
+            {trainers.map((trainer) => (
+              <article className="trainer-card" key={trainer.id}>
+                <div className="trainer-image">
+                  <img
+                    src={trainer.image}
+                    alt={trainer.name}
+                    loading="lazy"
+                  />
+
+                  <span className="trainer-number">
+                    {trainer.number}
+                  </span>
+                </div>
+
+                <div className="trainer-info">
+                  <h3>{trainer.name}</h3>
+                  <p>{trainer.specialty}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+
+
       </main>
     </div>
   );
