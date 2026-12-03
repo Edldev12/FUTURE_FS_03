@@ -130,7 +130,6 @@ function App() {
           <a href="#home">Home</a>
           <a href="#about">About</a>
           <a href="#programs">Programs</a>
-          <a href="#membership">Membership</a>
           <a href="#contact">Contact</a>
           <a href="#trainers">Trainers</a>
         </div>
