@@ -109,6 +109,10 @@ FUTURE_FS_03/
 │   ├── App.css
 │   ├── index.css
 │   └── main.jsx
+├── docs/
+│   └── BUSINESS_PITCH.md
+├── screenshots/
+│   └── gym-website.png
 ├── index.html
 ├── package.json
 ├── package-lock.json
@@ -116,6 +120,12 @@ FUTURE_FS_03/
 ```
 
 *The structure above is a general overview; actual folders and files may vary.*
+
+## 💼 Business Pitch
+
+This project includes a business pitch explaining the website's purpose and how it could help a local fitness business improve its online presence.
+
+[Read the Muscle Fitness Gym Business Pitch](docs/BUSINESS_PITCH.md)
 
 ## ⚠️ Important Notes
 
